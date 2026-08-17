@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FreshBite | Menu</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<nav class="navbar">
+  <a class="logo" href="index.html">🍔 FreshBite</a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="">Home</a></li><li><a href="menu.html" class="active">Menu</a></li><li><a href="restaurants.html" class="">Restaurants</a></li><li><a href="about.html" class="">About</a></li><li><a href="contact.html" class="">Contact</a></li><li><a href="cart.html" class="">Cart <span class="cart-count">0</span></a></li>
+  </ul>
+</nav>
+
+<section class="menu-header"><h1>Our Delicious Menu</h1><p>Fresh Food • Fast Delivery • Best Quality</p></section>
+<section class="search-section"><input id="search-input" type="search" placeholder="Search your favourite food..." oninput="searchFood()"></section>
+<section class="filter-section">
+<button onclick="filterCategory('All')" class="active">All</button><button onclick="filterCategory('Pizza')">Pizza</button>
+<button onclick="filterCategory('Burger')">Burger</button><button onclick="filterCategory('Indian')">Indian</button>
+<button onclick="filterCategory('Drinks')">Drinks</button><button onclick="filterCategory('Pasta')">Pasta</button>
+</section>
+<section class="menu-items"><div class="food-container" id="food-container"></div></section>
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-box"><h2>🍔 FreshBite</h2><p>Delicious food delivered fresh to your doorstep.</p></div>
+    <div class="footer-box"><h3>Quick Links</h3><ul>
+      <li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li>
+      <li><a href="restaurants.html">Restaurants</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+    </ul></div>
+    <div class="footer-box"><h3>Contact</h3><p>📞 +91 9876543210</p><p>✉ support@freshbite.com</p><p>📍 Ranchi, India</p></div>
+    <div class="footer-box"><h3>Follow Us</h3><div class="social-icons">
+      <i class="fab fa-facebook-f"></i><i class="fab fa-instagram"></i><i class="fab fa-twitter"></i><i class="fab fa-youtube"></i>
+    </div></div>
+  </div>
+  <hr><p class="copyright">© 2026 FreshBite. All Rights Reserved.</p>
+</footer>
+<script src="js/script.js"></script>
+</body></html>
